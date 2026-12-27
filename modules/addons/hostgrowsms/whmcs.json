@@ -1,0 +1,17 @@
+{
+    "schema": "1.0",
+    "type": "whmcs-addons",
+    "name": "hostgrowsms",
+    "license": "mit",
+    "category": "notifications",
+    "description": {
+        "name": "HOSTGROW SMS",
+        "tagline": "DLT-approved SMS for invoices, payments, services, domains and tickets."
+    },
+    "authors": [
+        {
+            "name": "HOSTGROW TECHNOLOGIES LLP",
+            "homepage": "https://sms.hostgrow.in"
+        }
+    ]
+}
